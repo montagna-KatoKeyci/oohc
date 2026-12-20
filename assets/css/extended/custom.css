@@ -617,3 +617,19 @@ hr.gallery-divider {
         margin-bottom: 0.3em;
     }
 }
+
+/* コースマップ直下の補足説明 */
+main .post-content p.course-map-note {
+    font-size: 0.95rem; /* 旧: 0.875rem */
+    line-height: 1.65;
+    color: var(--secondary);
+    margin-top: -0.25rem;
+    margin-bottom: 0.9rem;
+}
+
+@media screen and (max-width: 640px) {
+    main .post-content p.course-map-note {
+        font-size: 0.88rem; /* 旧: 0.82rem */
+        line-height: 1.6;
+    }
+}

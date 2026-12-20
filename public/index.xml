@@ -67,6 +67,7 @@
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -482,6 +483,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -913,6 +915,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -1375,6 +1378,7 @@ window.addEventListener(&#39;load&#39;, function() {
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -1792,7 +1796,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
-&lt;p&gt;往路の孫惣谷林道下部の九折から御供所までと、帰路の日原林道着地点から日原渓流釣り場までは、コンパスに狂いがある。
+&lt;p class=&#34;course-map-note&#34;&gt;往路の孫惣谷林道下部の九折から御供所までと、帰路の日原林道着地点から日原渓流釣り場までは、コンパスに狂いがある。&lt;/p&gt;
 
 
 
@@ -2172,7 +2176,10 @@ window.addEventListener(&#39;load&#39;, function() {
 
   }).addTo(map);
 });
-&lt;/script&gt;&lt;/p&gt;</description>
+&lt;/script&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;山行記録&#34;&gt;山行記録&lt;/h3&gt;
+&lt;p&gt;＞＞＞記入中&lt;/p&gt;</description>
     </item>
     <item>
       <title>西東京バス氷川車庫のバスダイヤ改正</title>
@@ -2238,6 +2245,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -2713,6 +2721,7 @@ Gaiaの柔らかなボーカルが、Ele Aの硬質なラップを惹き立て�
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -3149,6 +3158,7 @@ window.addEventListener(&#39;load&#39;, function() {
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -3570,6 +3580,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -4023,6 +4034,7 @@ window.addEventListener(&#39;load&#39;, function() {
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -4449,6 +4461,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -4899,6 +4912,7 @@ window.addEventListener(&#39;load&#39;, function() {
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -5317,6 +5331,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -5763,6 +5778,7 @@ window.addEventListener(&#39;load&#39;, function() {
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -6179,6 +6195,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -6632,6 +6649,7 @@ window.addEventListener(&#39;load&#39;, function() {
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -7061,6 +7079,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -7534,6 +7553,7 @@ ex-：もとバックパッカー55ヶ国/1年4ヶ月、もと白い犬の飼主
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -7950,6 +7970,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -8383,6 +8404,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -8836,6 +8858,7 @@ window.addEventListener(&#39;load&#39;, function() {
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -9260,6 +9283,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -9703,6 +9727,7 @@ window.addEventListener(&#39;load&#39;, function() {
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -10119,6 +10144,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -10551,6 +10577,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -11004,6 +11031,7 @@ window.addEventListener(&#39;load&#39;, function() {
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -11427,6 +11455,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -11888,6 +11917,7 @@ window.addEventListener(&#39;load&#39;, function() {
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -12318,6 +12348,7 @@ window.addEventListener(&#39;load&#39;, function() {
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -12735,6 +12766,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -13192,6 +13224,7 @@ window.addEventListener(&#39;load&#39;, function() {
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -13611,6 +13644,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 

@@ -66,6 +66,7 @@
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {

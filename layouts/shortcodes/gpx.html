@@ -1,3 +1,8 @@
+{{- with .Page.Params.map_note -}}
+  <p class="course-map-note">{{ . }}</p>
+{{- end -}}
+
+{{ $page := .Page }}
 {{ $page := .Page }}
 {{ $gpxFile := default "20260509_20260509.gpx" (.Get 0) }}
 

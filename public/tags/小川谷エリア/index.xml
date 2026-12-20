@@ -67,6 +67,7 @@
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -482,6 +483,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
@@ -926,6 +928,7 @@ window.addEventListener(&#39;load&#39;, function() {
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -1356,6 +1359,7 @@ window.addEventListener(&#39;load&#39;, function() {
 
 
 
+
 &lt;link rel=&#34;stylesheet&#34; href=&#34;https://unpkg.com/leaflet@1.9.4/dist/leaflet.css&#34; /&gt;
 &lt;style&gt;
   .gpx-container {
@@ -1773,6 +1777,7 @@ window.addEventListener(&#39;load&#39;, function() {
 &lt;/ul&gt;
 &lt;hr&gt;
 &lt;h3 id=&#34;コースマップ&#34;&gt;コースマップ&lt;/h3&gt;
+
 
 
 
